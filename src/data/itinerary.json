@@ -4,23 +4,47 @@
   "stops": [
     {
       "id": "1",
-      "time": "1:00 PM",
-      "place": "Urban Forest Cipete",
-      "coordinates": [-6.2747, 106.7990],
+      "time": "12:30 PM",
+      "place": "Cipete Raya MRT Station",
+      "coordinates": [-6.2695, 106.7964],
       "photo": "",
-      "note": "",
+      "note": "Meet here! Take exit towards Jl. Cipete Raya.",
       "links": [
-        { "label": "Google Maps", "url": "https://maps.google.com/?q=Urban+Forest+Cipete+Jakarta" }
+        { "label": "Google Maps", "url": "https://maps.google.com/?q=MRT+Cipete+Raya+Jakarta" }
       ]
     },
     {
       "id": "2",
+      "time": "12:35 PM",
+      "place": "Ayam Presto Cipete",
+      "coordinates": [-6.2722, 106.7962],
+      "photo": "",
+      "note": "Lunch stop. Their ayam presto is crispy outside, tender inside.",
+      "transport": { "mode": "Walking", "duration": "~5 min" },
+      "links": [
+        { "label": "Google Maps", "url": "https://maps.google.com/?q=Ayam+Presto+Cipete+Jakarta" }
+      ]
+    },
+    {
+      "id": "3",
+      "time": "2:15 PM",
+      "place": "Natsuka at Urban Forest",
+      "coordinates": [-6.2747, 106.7990],
+      "photo": "",
+      "note": "Japanese vibes inside a forest. Great spot to chill after lunch.",
+      "transport": { "mode": "Walking", "duration": "~7 min" },
+      "links": [
+        { "label": "Google Maps", "url": "https://maps.google.com/?q=Natsuka+Urban+Forest+Cipete+Jakarta" }
+      ]
+    },
+    {
+      "id": "4",
       "time": "7:00 PM",
       "place": "McDonald's Sarinah",
-      "transport": { "mode": "MRT + Walking", "duration": "~30 min" },
       "coordinates": [-6.1864, 106.8235],
       "photo": "",
-      "note": "",
+      "note": "The iconic Sarinah McD — first McDonald's in Indonesia. Good vibes.",
+      "transport": { "mode": "MRT + Walking", "duration": "~30 min" },
       "links": [
         { "label": "Google Maps", "url": "https://maps.google.com/?q=McDonald%27s+Sarinah+Jakarta" }
       ]

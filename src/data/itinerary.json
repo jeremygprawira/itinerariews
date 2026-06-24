@@ -1,0 +1,29 @@
+{
+  "title": "Our Day Out ✨",
+  "date": "Saturday, June 28, 2026",
+  "stops": [
+    {
+      "id": "1",
+      "time": "1:00 PM",
+      "place": "Urban Forest Cipete",
+      "coordinates": [-6.2747, 106.7990],
+      "photo": "",
+      "note": "",
+      "links": [
+        { "label": "Google Maps", "url": "https://maps.google.com/?q=Urban+Forest+Cipete+Jakarta" }
+      ]
+    },
+    {
+      "id": "2",
+      "time": "7:00 PM",
+      "place": "McDonald's Sarinah",
+      "transport": { "mode": "MRT + Walking", "duration": "~30 min" },
+      "coordinates": [-6.1864, 106.8235],
+      "photo": "",
+      "note": "",
+      "links": [
+        { "label": "Google Maps", "url": "https://maps.google.com/?q=McDonald%27s+Sarinah+Jakarta" }
+      ]
+    }
+  ]
+}

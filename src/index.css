@@ -1,0 +1,48 @@
+:root {
+  --cream: #FDF8F2;
+  --blush: #F4A7B9;
+  --blush-light: #FDE8EE;
+  --sage: #A8C5A0;
+  --sage-light: #E8F3E6;
+  --charcoal: #3D3D3D;
+  --muted: #888;
+  --card-bg: #FFFFFF;
+  --shadow: 0 4px 20px rgba(0,0,0,0.06);
+  --shadow-hover: 0 8px 30px rgba(0,0,0,0.1);
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--cream);
+  color: var(--charcoal);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Leaflet fix */
+.leaflet-container {
+  font-family: 'Nunito', sans-serif;
+  z-index: 0;
+}
+
+.leaflet-pane {
+  z-index: 0;
+}
+
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 10;
+}

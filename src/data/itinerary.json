@@ -39,12 +39,24 @@
     },
     {
       "id": "4",
+      "time": "4:30 PM",
+      "place": "Stulokal at Cipete MRT",
+      "coordinates": [-6.2700, 106.7968],
+      "photo": "",
+      "note": "Local brand store near the MRT. Good spot to browse before heading to Sarinah.",
+      "transport": { "mode": "Walking", "duration": "~10 min" },
+      "links": [
+        { "label": "Google Maps", "url": "https://maps.google.com/?q=Stulokal+Cipete+Jakarta" }
+      ]
+    },
+    {
+      "id": "5",
       "time": "7:00 PM",
       "place": "McDonald's Sarinah",
       "coordinates": [-6.1864, 106.8235],
       "photo": "",
       "note": "The iconic Sarinah McD — first McDonald's in Indonesia. Good vibes.",
-      "transport": { "mode": "MRT + Walking", "duration": "~30 min" },
+      "transport": { "mode": "MRT + Walking", "duration": "~25 min" },
       "links": [
         { "label": "Google Maps", "url": "https://maps.google.com/?q=McDonald%27s+Sarinah+Jakarta" }
       ]
